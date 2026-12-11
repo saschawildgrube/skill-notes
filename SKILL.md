@@ -10,8 +10,8 @@ The resulting list looks like this:
 * item 1
 * item 2
 * item 3
-  ** subitem 3.1
-  ** subitem 3.2
+** subitem 3.1
+** subitem 3.2
 
 If the notes consist of terms in French, combine the terms and phrases in different languages into one item.
 Also use capitalized prefixes, if notes seem to belong to one topic or project.
