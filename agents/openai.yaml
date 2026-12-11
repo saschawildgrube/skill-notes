@@ -1,0 +1,12 @@
+interface:
+  display_name: notes
+  short_description: Converts (unstructured) notes into a wiki-formatted bullet list.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
